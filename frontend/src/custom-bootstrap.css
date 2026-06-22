@@ -1,0 +1,26 @@
+
+:root {
+  --bs-primary: hsl(210, 70%, 55%);
+  --bs-primary-rgb: 59, 130, 246; 
+  --bs-primary-text: #fff;
+  --bs-primary-bg-subtle: hsla(210, 70%, 55%, 0.1);
+  --bs-success: hsl(150, 70%, 45%);
+  --bs-success-rgb: 34, 197, 94; 
+  --bs-success-text: #fff;
+  --bs-success-bg-subtle: hsla(150, 70%, 45%, 0.1);
+  --bs-secondary: hsl(270, 70%, 55%);
+  --bs-secondary-rgb: 139, 92, 246; 
+  --bs-secondary-text: #fff;
+  --bs-secondary-bg-subtle: hsla(270, 70%, 55%, 0.1);
+  --bs-body-bg: hsl(0, 0%, 97%);
+  --bs-body-color: hsl(0, 0%, 20%);
+  --bs-font-sans-serif: "Inter", "Outfit", system-ui, -apple-system, sans-serif;
+}
+
+
+.text-primary { color: var(--bs-primary) !important; }
+.bg-primary { background-color: var(--bs-primary) !important; }
+.text-success { color: var(--bs-success) !important; }
+.bg-success { background-color: var(--bs-success) !important; }
+.text-secondary { color: var(--bs-secondary) !important; }
+.bg-secondary { background-color: var(--bs-secondary) !important; }
